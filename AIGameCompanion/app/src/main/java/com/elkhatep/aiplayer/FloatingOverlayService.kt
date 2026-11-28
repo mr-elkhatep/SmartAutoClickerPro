@@ -309,9 +309,7 @@ class FloatingOverlayService : Service() {
 
         if (scn.rootShots.isEmpty()) {
             treeContainer.addView(TextView(this).apply {
-                text = "الشجرة الهرمية فارغة حالياً
-
-اضغط (+ لقطة أم) في الأعلى لالتقاط أول مستوى، ثم أضف تحته فروعاً تابعة (+فرع) أو بدائل (+ELSE)."
+                text = "الشجرة الهرمية فارغة حالياً اضغط (+ لقطة أم) في الأعلى لالتقاط أول مستوى، ثم أضف تحته فروعاً تابعة (+فرع) أو بدائل (+ELSE)."
                 textSize = 12.5f
                 setTextColor(Color.parseColor("#94A3B8"))
                 gravity = Gravity.CENTER
@@ -544,8 +542,7 @@ class FloatingOverlayService : Service() {
 
         if (list.isEmpty()) {
             container.addView(TextView(this).apply {
-                text = "لا توجد سيناريوهات.
-اضغط (+ جديد) لإنشاء أول سيناريو هرمي."
+                text = "لا توجد سيناريوهات.اضغط (+ جديد) لإنشاء أول سيناريو هرمي."
                 setTextColor(Color.parseColor("#94A3B8")); gravity = Gravity.CENTER; setPadding(16, 36, 16, 36)
             })
         } else {
